@@ -8,6 +8,9 @@ The code opens exactly that program in Google Colab; the QR code at the start of
 all programs of the chapter together. Only a free Google account is needed; nothing has to be
 installed. In Colab choose *Runtime → Run all*.
 
+Google may first show the message "Warning: This notebook was not authored by Google". This is normal for
+a notebook that is opened from GitHub: press **Run anyway**.
+
 ## All programs of a chapter in one notebook
 
 | Chapter | Topic | Solved examples | Applications | Open in Colab |
