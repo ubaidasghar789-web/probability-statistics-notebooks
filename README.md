@@ -282,7 +282,7 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Solved Example 7.2 | A complete sampling distribution | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.2.ipynb) |
 | Solved Example 7.3 | Why n-1? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.3.ipynb) |
 | Solved Example 7.4 | The largest observation | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.4.ipynb) |
-| Solved Example 7.5 | Mean of S^2 (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.5.ipynb) |
+| Solved Example 7.5 | Mean of S² (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.5.ipynb) |
 | Application Program 7.1 | The bootstrap: sampling distribution of a median | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.1.ipynb) |
 | Application Program 7.2 | Bias is worse than a small sample | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.2.ipynb) |
 | Solved Example 7.6 | Size of downloads | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.6.ipynb) |
@@ -293,9 +293,9 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Application Program 7.3 | Watching the central limit theorem | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.3.ipynb) |
 | Application Program 7.4 | Noise of a mini-batch gradient | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.4.ipynb) |
 | Solved Example 7.11 | Is the claimed standard deviation right? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.11.ipynb) |
-| Solved Example 7.12 | Probability for S^2 | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.12.ipynb) |
+| Solved Example 7.12 | Probability for S² | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.12.ipynb) |
 | Solved Example 7.13 | A limit for the spread | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.13.ipynb) |
-| Solved Example 7.14 | Mean and variance of S^2 | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.14.ipynb) |
+| Solved Example 7.14 | Mean and variance of S² | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.14.ipynb) |
 | Solved Example 7.15 | Where one degree of freedom goes (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/7.15.ipynb) |
 | Application Program 7.5 | The chi-squared result needs normal data | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.5.ipynb) |
 | Application Program 7.6 | Batch normalisation with small and large batches | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/7.6.ipynb) |
@@ -327,15 +327,15 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Solved Example 8.5 | Best weights for two instruments (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.5.ipynb) |
 | Application Program 8.1 | Bias and variance of polynomial models | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/8.1.ipynb) |
 | Application Program 8.2 | A hundred confidence intervals | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/8.2.ipynb) |
-| Solved Example 8.6 | sigma known | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.6.ipynb) |
-| Solved Example 8.7 | sigma unknown, small sample | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.7.ipynb) |
+| Solved Example 8.6 | σ known | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.6.ipynb) |
+| Solved Example 8.7 | σ unknown, small sample | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.7.ipynb) |
 | Solved Example 8.8 | How many measurements? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.8.ipynb) |
 | Solved Example 8.9 | A one-sided limit | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.9.ipynb) |
 | Solved Example 8.10 | Large sample (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.10.ipynb) |
 | Application Program 8.3 | A simulation that stops when the answer is exact enough | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/8.3.ipynb) |
 | Application Program 8.4 | Is the t interval good for skewed data? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/8.4.ipynb) |
-| Solved Example 8.11 | Prediction with known sigma | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.11.ipynb) |
-| Solved Example 8.12 | Prediction with unknown sigma | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.12.ipynb) |
+| Solved Example 8.11 | Prediction with known σ | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.11.ipynb) |
+| Solved Example 8.12 | Prediction with unknown σ | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.12.ipynb) |
 | Solved Example 8.13 | Is the new value an outlier? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.13.ipynb) |
 | Solved Example 8.14 | Tolerance limits | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.14.ipynb) |
 | Solved Example 8.15 | Where the formula comes from (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/8.15.ipynb) |
@@ -369,10 +369,10 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Solved Example 9.10 | The best division of the sample (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.10.ipynb) |
 | Application Program 9.3 | An A/B test day by day | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/9.3.ipynb) |
 | Application Program 9.4 | Two classifiers on the same test images | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/9.4.ipynb) |
-| Solved Example 9.11 | Interval for sigma^2 and sigma | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.11.ipynb) |
+| Solved Example 9.11 | Interval for σ² and σ | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.11.ipynb) |
 | Solved Example 9.12 | From the data | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.12.ipynb) |
 | Solved Example 9.13 | Only an upper limit is needed | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.13.ipynb) |
-| Solved Example 9.14 | How many values are needed for sigma? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.14.ipynb) |
+| Solved Example 9.14 | How many values are needed for σ? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.14.ipynb) |
 | Solved Example 9.15 | Derivation and a warning (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/9.15.ipynb) |
 | Application Program 9.5 | Jitter of two connections, with chi-squared and bootstrap intervals | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/9.5.ipynb) |
 | Application Program 9.6 | How well is sigma known? A picture for all sample sizes | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/9.6.ipynb) |
@@ -491,7 +491,7 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Solved Example 13.6 | Interval and test for the slope | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.6.ipynb) |
 | Solved Example 13.7 | Does the temperature matter? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.7.ipynb) |
 | Solved Example 13.8 | Mean value and single value | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.8.ipynb) |
-| Solved Example 13.9 | Analysis of variance and R^2 | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.9.ipynb) |
+| Solved Example 13.9 | Analysis of variance and R² | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.9.ipynb) |
 | Solved Example 13.10 | Mean and variance of the slope (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.10.ipynb) |
 | Application Program 13.3 | Users and memory: line, confidence band and prediction band | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/13.3.ipynb) |
 | Application Program 13.4 | A high R squared and still the wrong model | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/13.4.ipynb) |
@@ -499,7 +499,7 @@ a notebook that is opened from GitHub: press **Run anyway**.
 | Solved Example 13.12 | Is the correlation real? | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.12.ipynb) |
 | Solved Example 13.13 | Fisher's transformation | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.13.ipynb) |
 | Solved Example 13.14 | What r does not see | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.14.ipynb) |
-| Solved Example 13.15 | Why -1le rle1 (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.15.ipynb) |
+| Solved Example 13.15 | Why -1 ≤ r ≤ 1 (exam level) | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/examples/13.15.ipynb) |
 | Application Program 13.5 | A correlation matrix as a picture | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/13.5.ipynb) |
 | Application Program 13.6 | Large correlations between things that are not related | [open](https://colab.research.google.com/github/ubaidasghar789-web/probability-statistics-notebooks/blob/main/applications/13.6.ipynb) |
 
